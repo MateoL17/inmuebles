@@ -15,7 +15,7 @@ public class Main {
      * */
 
     public static void main(String[] args) {
-        System.out.println("Sistema de Gestión de Inmuebles");
+        System.out.println("- Sistema de Gestión de Inmuebles -");
 
         CasaRural casaRural = new CasaRural(1, 150, "Calle San Jose", 3, 2, 2, 50, 1200);
         CasaConjuntoCerrado casaCerrada = new CasaConjuntoCerrado(2, 200, "Conjunto Buena Vista Norte", 4, 3, 2, true, true, 500000);
